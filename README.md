@@ -29,6 +29,8 @@ Expected failure:
 @tanstack/router-devtools-core tried to access @tanstack/router-core, but it isn't declared in its dependencies
 ```
 
+![repro failure](docs/assets/repro-fails.png)
+
 `apps/fixed` adds `@tanstack/router-core` to dependencies:
 
 ```sh
@@ -36,6 +38,8 @@ yarn dev:fixed
 ```
 
 Expected result: Vite starts successfully.
+
+![fixed app starts](docs/assets/fixed-starts.png)
 
 ### 2. Duplicate `@tanstack/router-plugin`
 

@@ -1110,7 +1110,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/router-core@npm:1.171.14, @tanstack/router-core@npm:^1.171.14":
+"@tanstack/router-core@npm:1.171.14, @tanstack/router-core@npm:latest":
   version: 1.171.14
   resolution: "@tanstack/router-core@npm:1.171.14"
   dependencies:
@@ -1811,7 +1811,7 @@ __metadata:
     "@tanstack/react-router": "npm:latest"
     "@tanstack/react-router-devtools": "npm:latest"
     "@tanstack/router-cli": "npm:^1.132.0"
-    "@tanstack/router-core": "npm:^1.171.14"
+    "@tanstack/router-core": "npm:latest"
     "@tanstack/router-plugin": "npm:latest"
     "@testing-library/dom": "npm:^10.4.1"
     "@testing-library/react": "npm:^16.3.0"
