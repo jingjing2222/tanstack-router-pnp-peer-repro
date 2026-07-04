@@ -1,0 +1,14 @@
+{
+  "name": "tanstack-router-pnp-peer-repro",
+  "private": true,
+  "packageManager": "yarn@4.17.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:repro": "yarn workspace repro dev",
+    "dev:fixed": "yarn workspace fixed dev",
+    "build:repro": "yarn workspace repro build",
+    "build:fixed": "yarn workspace fixed build"
+  }
+}
